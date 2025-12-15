@@ -1,0 +1,6 @@
+@SoundWave.Platform.u202321510_HostAddress = http://localhost:5262
+
+GET {{SoundWave.Platform.u202321510_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
