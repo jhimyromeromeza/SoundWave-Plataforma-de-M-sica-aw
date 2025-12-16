@@ -4,7 +4,7 @@ using SoundWave.Platform.u202321510.Tracking.Domain.Model.ValueObjects;
 
 namespace SoundWave.Platform.u202321510.Tracking.Domain.Model.Aggregates;
 
-public class ListenRecords
+public partial class ListenRecords
 {
     public int Id { get; set; }
     public DeviceFingerprint DeviceFingerprint { get; set; }

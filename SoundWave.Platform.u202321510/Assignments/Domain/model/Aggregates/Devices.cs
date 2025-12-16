@@ -6,7 +6,7 @@ namespace SoundWave.Platform.u202321510.Assignments.Domain.model.Aggregates;
 /// <summary>
 /// Represents a device aggregate within the Assignments domain.
 /// </summary>
-public class Devices
+public partial class Devices
 {
     /// <summary>
     /// Gets the unique identifier of the device.
